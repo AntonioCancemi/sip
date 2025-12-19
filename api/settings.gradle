@@ -1,0 +1,4 @@
+rootProject.name = 'sip-api'
+includeBuild('../core')
+includeBuild('../connectors')
+includeBuild('../normalizers')

@@ -1,0 +1,3 @@
+rootProject.name = 'sip-normalizers'
+includeBuild('../core')
+includeBuild('../connectors')

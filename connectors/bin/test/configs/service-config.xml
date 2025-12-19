@@ -1,0 +1,4 @@
+<service>
+    <property name="retry.count">5</property>
+    <property name="feature.flag">enabled</property>
+</service>

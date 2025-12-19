@@ -1,0 +1,4 @@
+<configuration>
+    <entry key="service.timeout">45</entry>
+    <entry key="feature.toggle">on</entry>
+</configuration>

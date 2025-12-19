@@ -1,0 +1,4 @@
+<config>
+    <entry key="api.url">https://example.com/api</entry>
+    <entry key="timeout.seconds">30</entry>
+</config>
